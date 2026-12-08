@@ -14,6 +14,7 @@ namespace Ders_7
             Tapsiriq2();
             Tapsiriq3();
             Tapsiriq4();
+            Tapsiriq5();
             Tapsiriq6();
             Tapsiriq7();
             Tapsiriq8();
@@ -22,7 +23,6 @@ namespace Ders_7
             Tapsiriq11();
             Tapsiriq12();
             Tapsiriq13();
-            Tapsiriq14();
         }
 
         // 1. Massivdəki elementləri faktorialına yüksəlt: {5, 4, 6} -> {120, 24, 720}
@@ -149,10 +149,10 @@ namespace Ders_7
             Console.WriteLine();
         }
 
-        // 6. Ən çox təkrarlanan simvol və neçə dəfə təkrarlandığı
-        static void Tapsiriq6()
+        // 5. Ən çox təkrarlanan simvol və neçə dəfə təkrarlandığı
+        static void Tapsiriq5()
         {
-            Console.WriteLine("\n----- 6-cı tapşırıq -----");
+            Console.WriteLine("\n----- 5-ci tapşırıq -----");
 
             Console.Write("Yazı daxil edin: ");
             string yazi = Console.ReadLine();
@@ -186,10 +186,10 @@ namespace Ders_7
             Console.WriteLine("Simvol: " + eynCox + ", " + maxSay + " dəfə");
         }
 
-        // 7. Yazıdan boşluqları silmək
-        static void Tapsiriq7()
+        // 6. Yazıdan boşluqları silmək
+        static void Tapsiriq6()
         {
-            Console.WriteLine("\n----- 7-ci tapşırıq -----");
+            Console.WriteLine("\n----- 6-cı tapşırıq -----");
 
             Console.Write("Yazı daxil edin: ");
             string yazi = Console.ReadLine();
@@ -206,10 +206,10 @@ namespace Ders_7
             Console.WriteLine("Nəticə: " + yeni);
         }
 
-        // 8. Yazılar siyahısında verilmiş hərfin sayı
-        static void Tapsiriq8()
+        // 7. Yazılar siyahısında verilmiş hərfin sayı
+        static void Tapsiriq7()
         {
-            Console.WriteLine("\n----- 8-ci tapşırıq -----");
+            Console.WriteLine("\n----- 7-ci tapşırıq -----");
 
             Console.Write("Neçə yazı olacaq: ");
             int n = int.Parse(Console.ReadLine());
@@ -239,10 +239,10 @@ namespace Ders_7
             Console.WriteLine("Nəticə: " + say);
         }
 
-        // 9. Yazının əvvəlindəki boşluqları silmək
-        static void Tapsiriq9()
+        // 8. Yazının əvvəlindəki boşluqları silmək
+        static void Tapsiriq8()
         {
-            Console.WriteLine("\n----- 9-cu tapşırıq -----");
+            Console.WriteLine("\n----- 8-ci tapşırıq -----");
 
             Console.Write("Yazı daxil edin: ");
             string yazi = Console.ReadLine();
@@ -252,10 +252,10 @@ namespace Ders_7
             Console.WriteLine("Nəticə: \"" + yeni + "\"");
         }
 
-        // 10. İki ədəd üzərində əməliyyat (+, -, *, /)
-        static void Tapsiriq10()
+        // 9. İki ədəd üzərində əməliyyat (+, -, *, /)
+        static void Tapsiriq9()
         {
-            Console.WriteLine("\n----- 10-cu tapşırıq -----");
+            Console.WriteLine("\n----- 9-cu tapşırıq -----");
 
             Console.Write("Birinci ədəd: ");
             double a = double.Parse(Console.ReadLine());
@@ -295,10 +295,10 @@ namespace Ders_7
             }
         }
 
-        // 11. Yazıda A hərfi varmı?
-        static void Tapsiriq11()
+        // 10. Yazıda A hərfi varmı?
+        static void Tapsiriq10()
         {
-            Console.WriteLine("\n----- 11-ci tapşırıq -----");
+            Console.WriteLine("\n----- 10-cu tapşırıq -----");
 
             Console.Write("Yazı daxil edin: ");
             string yazi = Console.ReadLine();
@@ -323,10 +323,10 @@ namespace Ders_7
             }
         }
 
-        // 12. Yazıda neçə A hərfi var?
-        static void Tapsiriq12()
+        // 11. Yazıda neçə A hərfi var?
+        static void Tapsiriq11()
         {
-            Console.WriteLine("\n----- 12-ci tapşırıq -----");
+            Console.WriteLine("\n----- 11-ci tapşırıq -----");
 
             Console.Write("Yazı daxil edin: ");
             string yazi = Console.ReadLine();
@@ -343,10 +343,10 @@ namespace Ders_7
             Console.WriteLine("A hərfinin sayı: " + say);
         }
 
-        // 13. Müsbət cüt ədədin kvadratı
-        static void Tapsiriq13()
+        // 12. Müsbət cüt ədədin kvadratı
+        static void Tapsiriq12()
         {
-            Console.WriteLine("\n----- 13-cü tapşırıq -----");
+            Console.WriteLine("\n----- 12-ci tapşırıq -----");
 
             int eded;
             do
@@ -359,10 +359,10 @@ namespace Ders_7
             Console.WriteLine("Kvadratı: " + (eded * eded));
         }
 
-        // 14. Təhsil növünə görə saat
-        static void Tapsiriq14()
+        // 13. Təhsil növünə görə saat
+        static void Tapsiriq13()
         {
-            Console.WriteLine("\n----- 14-cü tapşırıq -----");
+            Console.WriteLine("\n----- 13-cü tapşırıq -----");
 
             Console.Write("Təhsil növü: ");
             string tehsil = Console.ReadLine();
